@@ -2952,6 +2952,13 @@ footer .group-identity:after{
 
 .highlight-box .highlight-info {
 	padding-bottom: 30px;
+
+	/* fix the layout problem: */
+	display: inline-block;
+	vertical-align: top;
+	float: none;
+	margin-right: -4px;
+	/* /fix the layout problem */
 }
 @media (max-width: 767px) {
 	.highlight-box .highlight-info {
@@ -3086,4 +3093,8 @@ footer .group-identity:after{
 #prev.disabled {
 	opacity: 0.2;
 }
+
 /* Start of yearly events */
+#event-image {
+	max-width: 100%;
+}
