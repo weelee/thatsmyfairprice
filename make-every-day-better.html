@@ -308,7 +308,7 @@
                 </div>
 				
 				<!-- Start of yearly events -->
-				<div class="sub-section-wrapper">
+				<!-- <div class="sub-section-wrapper">
                     <div class="container">
                         <div class="clearfix">
 							<div id="timeline">
@@ -364,7 +364,250 @@
 							</div>
                         </div>
                     </div>
-                </div>
+                </div> -->
+				
+				<!-- page colour scheme: -->
+				<style>
+					/* normal state */
+					.slider-timeline .slider-nav .slick-arrow,
+					.slider-timeline .slider-nav .slide-nav.slick-current .point-dot
+					{
+					  border-color: #ffaa00;
+					}
+
+					.slider-timeline .slider-nav .slide-nav.slick-current .point-dot:after,
+					.slider-timeline .slider-nav .slide-nav.slick-current .point-content
+					{
+					  background-color: #ffaa00;
+					}
+
+					/* hover effect */
+					.slider-timeline .slider-nav .slick-arrow:hover,
+					.slider-timeline .slider-nav .slide-nav.slick-current .point-dot:hover
+					{
+					  border-color: #ffcc00;
+					}
+
+					.slider-timeline .slider-nav .slide-nav.slick-current .point-dot:hover:after,
+					.slider-timeline .slider-nav .slide-nav.slick-current .point-content:hover
+					{
+					  background-color: #ffcc00;
+					}
+
+					/* active state */
+					.slider-timeline .slider-nav .slick-arrow:active,
+					.slider-timeline .slider-nav .slide-nav.slick-current .point-dot:active
+					{
+					  border-color: #eeaa00;
+					}
+
+					.slider-timeline .slider-nav .slide-nav.slick-current .point-dot:active:after,
+					.slider-timeline .slider-nav .slide-nav.slick-current .point-content:active
+					{
+					  background-color: #eeaa00;
+					}
+				</style>
+				<!-- /page colour scheme -->
+				
+				<!-- begin: Timeline HTML -->
+				<div class="sub-section-wrapper">
+                    <div class="container">
+						<section class="slider-timeline">
+							<div class="container">
+								<div class="row">
+									<div class="slider slider-nav">
+										<div class="slide-nav">
+											<div class="nav-point text-center">
+												<div class="point-label">
+													1994
+												</div>
+												<div class="point-dot">
+												</div>
+												<div class="point-content">
+													<div class="wrapper-img hidden-xs">
+														<img src="./assets/img/walking.jpg">
+													</div>
+													<div class="wrapper-content text-center">
+														 Absorption of GST
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="slide-nav">
+											<div class="nav-point text-center">
+												<div class="point-label">
+													1997-1998
+												</div>
+												<div class="point-dot">
+												</div>
+												<div class="point-content">
+													<div class="wrapper-img hidden-xs">
+														<img src="./assets/img/walking.jpg">
+													</div>
+													<div class="wrapper-content text-center">
+														 Asian Financial Crisis
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="slide-nav">
+											<div class="nav-point text-center">
+												<div class="point-label">
+													2003
+												</div>
+												<div class="point-dot">
+												</div>
+												<div class="point-content">
+													<div class="wrapper-img hidden-xs">
+														<img src="./assets/img/walking.jpg">
+													</div>
+													<div class="wrapper-content text-center">
+														 SARS
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="slide-nav">
+											<div class="nav-point text-center">
+												<div class="point-label">
+													2004
+												</div>
+												<div class="point-dot">
+												</div>
+												<div class="point-content">
+													<div class="wrapper-img hidden-xs">
+														<img src="./assets/img/walking.jpg">
+													</div>
+													<div class="wrapper-content text-center">
+														 Avian Flu
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="slide-nav">
+											<div class="nav-point text-center">
+												<div class="point-label">
+													2005
+												</div>
+												<div class="point-dot">
+												</div>
+												<div class="point-content">
+													<div class="wrapper-img hidden-xs">
+														<img src="./assets/img/walking.jpg">
+													</div>
+													<div class="wrapper-content text-center">
+														 Dengue Outbreak
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="slide-nav">
+											<div class="nav-point text-center">
+												<div class="point-label">
+													2006
+												</div>
+												<div class="point-dot">
+												</div>
+												<div class="point-content">
+													<div class="wrapper-img hidden-xs">
+														<img src="./assets/img/walking.jpg">
+													</div>
+													<div class="wrapper-content text-center">
+														 Malaria Outbreak
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="slide-nav">
+											<div class="nav-point text-center">
+												<div class="point-label">
+													2007
+												</div>
+												<div class="point-dot">
+												</div>
+												<div class="point-content">
+													<div class="wrapper-img hidden-xs">
+														<img src="./assets/img/walking.jpg">
+													</div>
+													<div class="wrapper-content text-center">
+														 Enough disasters already!
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div class="slider slider-content text-left">
+										<div class="slide-content">
+											<div class="wrapper-img">
+												<img class="fullwidth" src="./assets/img/walking.jpg">
+											</div>
+											<h4>Absorption of GST</h4>
+											<p>
+												Sed quis tincidunt diam. Proin porta a leo quis aliquam. Duis vulputate malesuada egestas. Proin turpis nunc, feugiat id quam a, tincidunt hendrerit ante. Etiam eget purus augue. Vivamus ut sapien et sapien suscipit eleifend a id turpis. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Curabitur dolor justo, eleifend eu orci sed, porttitor interdum dolor.
+											</p>
+										</div>
+										<div class="slide-content">
+											<div class="wrapper-img">
+												<img class="fullwidth" src="./assets/img/walking.jpg">
+											</div>
+											<h4>Asian Financial Crisis</h4>
+											<p>
+												Fusce tincidunt nunc nec erat cursus vulputate. Proin malesuada, sapien quis pretium maximus, ex ante fermentum ante, eget ullamcorper sem nunc at augue. Quisque vel ipsum posuere, suscipit odio eu, auctor nulla.
+											</p>
+										</div>
+										<div class="slide-content">
+											<div class="wrapper-img">
+												<img class="fullwidth" src="./assets/img/walking.jpg">
+											</div>
+											<h4>SARS</h4>
+											<p>
+												Praesent mollis lorem massa, a posuere urna suscipit euismod. Quisque eget velit posuere risus tincidunt euismod et quis velit. Nam ultricies ultricies mauris nec tempus. Quisque sed lorem massa. Mauris condimentum feugiat ipsum, eu cursus turpis varius quis.
+											</p>
+										</div>
+										<div class="slide-content">
+											<div class="wrapper-img">
+												<img class="fullwidth" src="./assets/img/walking.jpg">
+											</div>
+											<h4>Avian Flu</h4>
+											<p>
+												Morbi aliquet augue risus, ut dapibus metus egestas id. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Quisque dictum venenatis nunc non ullamcorper. Fusce id lobortis diam, et rutrum dui. Nullam nunc ante, posuere nec nunc vel, lacinia vulputate turpis.
+											</p>
+										</div>
+										<div class="slide-content">
+											<div class="wrapper-img">
+												<img class="fullwidth" src="./assets/img/walking.jpg">
+											</div>
+											<h4>Dengue Outbreak</h4>
+											<p>
+												Donec ultrices id diam vel congue. In non cursus ante, nec suscipit mauris. Praesent interdum quam a purus pharetra lobortis. Nam ultrices suscipit nulla ac elementum. Nullam a sollicitudin felis. Sed nunc lectus, pretium sit amet metus sit amet, semper iaculis erat.
+											</p>
+										</div>
+										<div class="slide-content">
+											<div class="wrapper-img">
+												<img class="fullwidth" src="./assets/img/walking.jpg">
+											</div>
+											<h4>Malaria Outbreak</h4>
+											<p>
+												Aenean at orci at lacus sodales tincidunt sit amet non quam. Curabitur interdum ultricies augue, et lacinia elit gravida eget. Sed auctor enim in quam vestibulum, laoreet porta neque scelerisque. Etiam vestibulum libero justo, ac consequat quam congue a.
+											</p>
+										</div>
+										<div class="slide-content">
+											<div class="wrapper-img">
+												<img class="fullwidth" src="./assets/img/walking.jpg">
+											</div>
+											<h4>Enough with all the disasters already! Geez...</h4>
+											<p>
+												Quisque quis diam metus. Phasellus dictum pharetra tellus vitae eleifend. Aenean fermentum orci ac ligula vulputate scelerisque. In at vulputate tortor. Praesent semper ante sed dui rutrum rhoncus. Proin bibendum lectus eu sem posuere, non viverra elit semper.
+											</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+				<!-- end: Timeline HTML -->
+				
 				<!-- End of yearly events -->
             </div>
         </div>
@@ -558,56 +801,49 @@
                                 </div>
 								<p class="title">Yellow Dot</p>
 								<p class="description">FairPrice introduced a range of over 200 “Yellow Dot” basic items that are 20 to 25 per cent cheaper than comparable top national brands.</p>
-								<a href="/home" target="_self" class="button" style="color: #043c6b;background-color:#ff5a5a" data-default-fontcolor="#043c6b" data-default-bgcolor="#ff5a5a" data-hover-fontcolor="#043c6b" data-hover-bgcolor="#b23f3e" data-active-fontcolor="#ffffff" data-active-bgcolor="#7f2d2c">LEARN MORE</a>
-                            </div>
+							</div>
                             <div class="col-xs-6 col-md-3 highlight-info">
                                 <div class="image-box">
                                     <img src="./assets/img/highlight-box-membership-rebate.png" alt="Membership Rebate"/>
                                 </div>
 								<p class="title">Every Day Low Price</p>
 								<p class="description">FairPrice introduced a basket of Everyday Low Price (EDLP) essential items priced equal to or lower than competitors to ensure affordability.</p>
-								<a href="/home" target="_self" class="button" style="color: #043c6b;background-color:#ff5a5a" data-default-fontcolor="#043c6b" data-default-bgcolor="#ff5a5a" data-hover-fontcolor="#043c6b" data-hover-bgcolor="#b23f3e" data-active-fontcolor="#ffffff" data-active-bgcolor="#7f2d2c">LEARN MORE</a>
-                            </div>
+							</div>
                             <div class="col-xs-6 col-md-3 highlight-info">
                                 <div class="image-box">
                                     <img src="./assets/img/highlight-box-link-points.png" alt="Link Points"/>
                                 </div>
 								<p class="title">Housebrand</p>
 								<p class="description">FairPrice introduced its own range of housebrand products to offer customers quality goods at great value and savings.</p>
-								<a href="/home" target="_self" class="button" style="color: #043c6b;background-color:#ff5a5a" data-default-fontcolor="#043c6b" data-default-bgcolor="#ff5a5a" data-hover-fontcolor="#043c6b" data-hover-bgcolor="#b23f3e" data-active-fontcolor="#ffffff" data-active-bgcolor="#7f2d2c">LEARN MORE</a>
-                            </div>
+							</div>
                             <div class="col-xs-6 col-md-3 highlight-info">
                                 <div class="image-box">
                                     <img src="./assets/img/highlight-box-pioneers.png" alt="Pioneers Generation Discount"/>
                                 </div>
 								<p class="title">Value Fresh</p>
 								<p class="description">An exclusive range offering a range of 30 fresh products comprising fresh vegetables, priced 5 to 10 per cent lower than the existing FairPrice housebrand range for fresh produce.</p>
-								<a href="/home" target="_self" class="button" style="color: #043c6b;background-color:#ff5a5a" data-default-fontcolor="#043c6b" data-default-bgcolor="#ff5a5a" data-hover-fontcolor="#043c6b" data-hover-bgcolor="#b23f3e" data-active-fontcolor="#ffffff" data-active-bgcolor="#7f2d2c">LEARN MORE</a>
-                            </div>
+							</div>
 							<div class="col-xs-6 col-md-3 highlight-info">
                                 <div class="image-box">
                                     <img src="./assets/img/highlight-box-yellow-dot.png" alt="Yellow Dot"/>
                                 </div>
 								<p class="title">Membership Rebate</p>
 								<p class="description">FairPrice members receive rebates each time you shop at FairPrice. This adds up to a generous rebate at the end of the year.</p>
-								<a href="/home" target="_self" class="button" style="color: #043c6b;background-color:#ff5a5a" data-default-fontcolor="#043c6b" data-default-bgcolor="#ff5a5a" data-hover-fontcolor="#043c6b" data-hover-bgcolor="#b23f3e" data-active-fontcolor="#ffffff" data-active-bgcolor="#7f2d2c">LEARN MORE</a>
-                            </div>
+							</div>
                             <div class="col-xs-6 col-md-3 highlight-info">
                                 <div class="image-box">
                                     <img src="./assets/img/highlight-box-every-day-low-price.png" alt="Every Day Low Price"/>
                                 </div>
 								<p class="title">Link Points</p>
 								<p class="description">Accumulate LinkPoints on your link card with purchases above $20, and use these points to pay for your groceries.</p>
-								<a href="/home" target="_self" class="button" style="color: #043c6b;background-color:#ff5a5a" data-default-fontcolor="#043c6b" data-default-bgcolor="#ff5a5a" data-hover-fontcolor="#043c6b" data-hover-bgcolor="#b23f3e" data-active-fontcolor="#ffffff" data-active-bgcolor="#7f2d2c">LEARN MORE</a>
-                            </div>
+							</div>
                             <div class="col-xs-6 col-md-3 highlight-info">
                                 <div class="image-box">
                                     <img src="./assets/img/highlight-box-house-brand.png" alt="House Brand"/>
                                 </div>
 								<p class="title">Pioneers Generation Discount</p>
 								<p class="description">Pioneer Generation members receive a 3% every Monday, while priority queues make it easier for you to make payment.</p>
-								<a href="/home" target="_self" class="button" style="color: #043c6b;background-color:#ff5a5a" data-default-fontcolor="#043c6b" data-default-bgcolor="#ff5a5a" data-hover-fontcolor="#043c6b" data-hover-bgcolor="#b23f3e" data-active-fontcolor="#ffffff" data-active-bgcolor="#7f2d2c">LEARN MORE</a>
-                            </div>
+							</div>
                             <div class="col-xs-6 col-md-3 highlight-info"></div>
                         </div>
                     </div>

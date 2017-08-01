@@ -938,3 +938,105 @@ function showEventDetail(i) {
 	$('#event-image').attr('src', imageurl);
 	$('#event-description').html(description);
 }
+
+/* slider timeline */
+$.fn.applyTimelineCarousel = function(options) {
+    var element = this;
+    var settings = $.extend({}, options);
+
+    function reheight_slide_nav() {
+        var windowidth = $(window).width();
+        var prevwidth = $(element).attr('slick-window-width');
+
+        if (!prevwidth || prevwidth != windowidth) {
+            $(element).attr({
+                'slick-window-width': windowidth,
+            });
+
+            var navheightmax = 0;
+            $(element).find('.slide-nav .point-content').each(function(nx, nav) {
+
+                $(nav).css({
+                    'height': "",
+                });
+                var navheight = $(nav).outerHeight();
+                if (navheight > navheightmax) {
+                    navheightmax = navheight;
+                }
+            });
+
+            $(element).find('.slide-nav .point-content').each(function(nx, nav) {
+                $(nav).css({
+                    'height': navheightmax + "px",
+                });
+            });
+        }
+    }
+
+    $(element).find('.slider-nav').on("init.reheightSlideNav", function() {
+        setTimeout(function() {
+            reheight_slide_nav();
+            check_override_last_slide();
+        }, 99);
+    });
+
+    function check_override_last_slide (nextSlide)
+    {
+        if (nextSlide == undefined) { nextSlide = 1; }
+        var navslides = $(element).find ('.slide-nav').length;
+        var navarrownext = $(element).find ('.slick-arrow.slick-next');
+        if (nextSlide < navslides - 1)
+        {
+            $(navarrownext).addClass ("override");
+        }
+        else
+        {
+            $(navarrownext).removeClass ("override");
+        }
+    }
+
+    $(element).find('.slider-nav').on("beforeChange.checkIfLastSlide", function(event, slick, currentSlide, nextSlide) {
+        check_override_last_slide (nextSlide);
+    });
+
+    $(window).on("resize.reheightSlideNav", function() {
+        setTimeout(function() {
+            reheight_slide_nav();
+        }, 99);
+    });
+
+    $(element).find('.slider-content').slick({
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        arrows: false,
+        infinite: false,
+        asNavFor: '.slider-nav'
+    });
+
+    $(element).find('.slider-nav').slick({
+        slidesToScroll: 1,
+        asNavFor: '.slider-content',
+        focusOnSelect: true,
+        slidesToShow: 5,
+        infinite: false,
+        draggable: false,
+        swipeToSlide: false,
+        responsive: [{
+                breakpoint: 992,
+                settings: {
+                    slidesToShow: 3
+                }
+            },
+            {
+                breakpoint: 768,
+                settings: {
+                    slidesToShow: 2
+                }
+            }
+        ]
+    });
+};
+
+$(document).on("ready", function() {
+    $('.slider-timeline').applyTimelineCarousel();
+});
